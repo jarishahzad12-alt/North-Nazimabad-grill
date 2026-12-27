@@ -13,3 +13,4 @@ A responsive single-page restaurant website built for CSP-111 / ICT Lab 13 featu
    ```bash
    git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
    cd your-repo-name
+   https://jarishahzad12-alt.github.io/North-Nazimabad-grill/
