@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Nazimabad Grill — Single-Page Portal</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: page-specific hero & form accents */
+    .hero-badge {
+      display: inline-block;
+      background-color: #fef3c7;
+      color: #92400e;
+      border: 1px solid #f59e0b;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      margin-bottom: 12px;
+    }
+    .form-status {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      display: none;
+    }
+    .hero-image {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin: 16px 0;
+      border: 1px solid #cbd5e1;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Primary Navigation">
+      <a href="#menu" class="brand">North Nazimabad Grill</a>
+      <button type="button" id="menuToggle" class="nav-toggle" aria-expanded="false">Menu</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu" class="section">
+      <!-- Inline CSS demonstration on a single element -->
+      <span class="hero-badge" style="letter-spacing: 0.04em;">Freshly Prepared Daily</span>
+      <h1>Restaurant Menu & Information Portal</h1>
+      <p>Charcoal-grilled platters, house spices, and family combos built for dine-in and pickup.</p>
+      <img src="C:\Users\LENOVO\Desktop\FooodWebsite\Prompt.jpg" alt="Charcoal-grilled skewers, seekh kebabs, garlic naan, and raita" class="hero-image">
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-category="all">All</button>
+        <button type="button" class="filter-btn" data-category="grill">Grill</button>
+        <button type="button" class="filter-btn" data-category="sides">Sides</button>
+      </div>
+      <div id="menuGrid" class="card-grid"></div>
+    </section>
+
+    <section id="specials" class="section section-alt">
+      <h2>Chef Specials</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Smoked Tikka Platter</h3>
+          <p>Marinated overnight and finished over live coals with mint chutney and naan.</p>
+        </article>
+        <article class="card">
+          <h3>Karachi Seekh Trio</h3>
+          <p>Hand-minced beef skewers seasoned with roasted cumin, coriander, and green chili.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Us</h2>
+      <p>
+        Founded as a neighborhood kitchen serving consistent portions, clean prep standards,
+        and fast table service from lunch through late-night hours.
+      </p>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <h2>Reservations & Inquiries</h2>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Inquiry</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>CSP-111 Lab 13 Demo · Block F, North Nazimabad, Karachi · hello@nn-grill.example</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+CSP-111 / ICT Lab 13 — AI Prompts Log
+Project: North Nazimabad Grill (Single-Page Portal)
+
+1. Brand Identity & Copy
+- Prompt: Write concise restaurant copy, menu categories (All, Grill, Sides), chef specials, and contact labels for a single-page portal in North Nazimabad, Karachi.
+- Output used: Hero tagline, section headings, menu descriptions, and footer contact line in index.html.
+
+2. Visual Asset Generation
+- Prompt: Generate a warm editorial food photograph of charcoal-grilled skewers, seekh kebabs, garlic naan, and raita on a wooden table.
+- Output used: Saved locally as Prompt.jpg and rendered in the menu/hero section of index.html.
+
+3. Layout, CSS Methods & Responsive Polish
+- Prompt: Build a responsive single-page layout using semantic HTML5, external CSS (styles.css), internal <style> rules, and inline styling, with a warm charcoal-grill palette and mobile navigation.
+- Output used: styles.css and internal/inline styles in index.html.
+
+4. Client-Side JavaScript
+- Prompt: Add DOM rendering and category filtering for menu items, mobile nav toggle state, and client-side form validation with status feedback.
+- Output used: script.js.
+
+5. Documentation & Deployment
+- Prompt: Draft README.md covering project summary, tech stack, local setup commands, and GitHub Pages deployment steps.
+- Output used: README.md.
